@@ -1,20 +1,20 @@
 {
-  "name": "python_incidentio_client",
-  "package": "python-incidentio-client",
-  "version": "1.0.0",
-  "title": "مكتبة python_incidentio_client — مكتبة incident_io_client للغة APL للغة APL",
-  "description": "مكتبة incident_io_client للغة APL. كلمات عربية للغة APL تلف حزمة incident_io_client.",
-  "entry": "python_incidentio_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-incidentio-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_incidentio_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_incidentio_client"
+ "name": "python_incidentio_client",
+ "package": "python-incidentio-client",
+ "version": "1.0.0",
+ "title": "مكتبة python_incidentio_client للغة APL",
+ "description": "مكتبة incident_io_client للغة APL. كلمات عربية للغة APL تلف حزمة incident_io_client.",
+ "entry": "python_incidentio_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-incidentio-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_incidentio_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_incidentio_client"
 }
